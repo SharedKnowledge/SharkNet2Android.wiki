@@ -1,5 +1,5 @@
 #Releases
-## 1
+## Release 1
 Features:
 * Contact management
 * Public Key Infrastructure / Certificate Exchange
@@ -9,7 +9,7 @@ Features:
 supported layer 2 protocols
 * Bluetooth
 
-## 2
+## Release 2
 additional features
 * support of steganography to initiate a closed chat with a public social network without getting recognized
 * [not yet defined]
