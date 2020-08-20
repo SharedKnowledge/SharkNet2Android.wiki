@@ -46,3 +46,8 @@ All messages shall now be visible on A and C
 * connect A with B
 All messages are now visible on B
 
+## Makan - closed chat
+[TODO]
+
+## Contacts
+
