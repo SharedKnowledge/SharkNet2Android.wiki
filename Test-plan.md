@@ -57,5 +57,24 @@ All messages are now visible on B
 [TODO]
 
 ## Contacts
-[TODO]
+### direct meeting - credential exchange / certificate creation.
+Two phone A and B required
+* Connect both phones with Bluetooth (or another protocol in version 2 and higher)
+* Let A add another person. A is going to wait for credential information.
+* Let B send credential information.
+* A must receive credential information and make an identity check with transmitted secret.
+* A accepts this credential.
+
+There must be a new person entry on A. Person B is know known with an identity assurance of 100% (best value).
+
+* change roles of A and B and do it again. Both should know each other with IA of 100%
+
+### certificate transfer
+Three phone A, B, C required. It is assumed that A and B already exchanged credentials.
+* Connect A (or B) with C
+
+C should know see B (or A) in its person list. IA must be 0%
+
+* A (or B) sends its credential to C.
+C should now see A in its person list with IA 100%. IA of B shall now be at 90%.
 
