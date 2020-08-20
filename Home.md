@@ -2,4 +2,4 @@ SN2 is going to be showcase. It is a proof of concept a pure mobile decentralize
 
 SN2 is a pure non-profit project. Most work is do at [HTW Berlin](https://www.htw-berlin.de/). Don't hesitate to contact [me](https://github.com/orgs/SharedKnowledge/people/thsc42).
 
-While the technical basis became quite stable, we are still in pre-releases with SN2.
+While the technical basis became quite stable, we are still in pre-releases with SN2. The release and test plan is more or less for internal use - but feel free to have a look. 
