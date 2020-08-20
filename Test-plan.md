@@ -53,8 +53,6 @@ All messages shall now be visible on A and C
 
 All messages are now visible on B
 
-## Makan - closed chat
-[TODO]
 
 ## Contacts
 ### direct meeting - credential exchange / certificate creation.
@@ -77,4 +75,20 @@ C should know see B (or A) in its person list. IA must be 0%
 
 * A (or B) sends its credential to C.
 C should now see A in its person list with IA 100%. IA of B shall now be at 90%.
+
+## Makan - closed chat
+### closed chat creation and simple exchange
+Two phone A and B required. Assumed that A and B have exchanged credentials. A and B are not connected.
+
+* A creates a closed chat, add member B and enters a message
+* A and B connect
+
+B sees now the newly created chat and the message
+
+### closed chat - test on not transfering messages to non members
+A and B required. Assumed that test closed chat creation was performed
+
+* Connect A and C
+That's a funny test: Nothing should happen on both side. C must not see the newly created chat nor messages inside it.
+
 
