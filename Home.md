@@ -1,3 +1,5 @@
-SN2 is going to be showcase. It is a proff of concept a pure mobile decentralized system based on ASAP. ASAP is routing protocol optimized for ad-hoc networks. ASAP apps can work even without Internet access - because it is gone or shall be avoided, see [ASAP Wiki](https://github.com/SharedKnowledge/ASAPJava/wiki) for more details.
+SN2 is going to be showcase. It is a proof of concept a pure mobile decentralized system based on ASAP. ASAP is routing protocol optimized for ad-hoc networks. ASAP apps can work even without Internet access - because it is gone or shall be avoided, see [ASAP Wiki](https://github.com/SharedKnowledge/ASAPJava/wiki) for more details.
 
 SN2 is a pure non-profit project. Most work is do at [HTW Berlin](https://www.htw-berlin.de/). Don't hesitate to contact [me](https://github.com/orgs/SharedKnowledge/people/thsc42).
+
+While the technical basis became quite stable, we are still in pre-releases with SN2.
