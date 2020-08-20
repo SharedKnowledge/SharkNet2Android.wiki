@@ -1,4 +1,8 @@
 # Version 1
+General remark: There are three java libs which perform most of the algorithms. All features below are tested with those libraries but no in combination with the ASAPAndroid lib and with this application. Potential errors will be originated (in most cases) in some bad use of API, wrong states, or similar stuff that comes from the combination of all those parts.
+
+Don't even think of writing test which check behaviour of ASAP, the chat implementation (makan) or certificate exchange. Debugging and testing must be done in those libs. It is much easier. SN2 is too complex.
+
 ## Set up
 Install app on an phone. Start app.
 A screen must appear that forces to enter a user name and creates an RSA key pair.
