@@ -3,6 +3,12 @@ General remark: There are three java libs which perform most of the algorithms. 
 
 Don't even think of writing test which check behaviour of ASAP (see [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki)), the chat implementation ([makan](https://github.com/SharedKnowledge/MakanJava)) or [certificate exchange](https://github.com/SharedKnowledge/ASAPCertificateExchange). Debugging and testing must be done in those libs. It is much easier. SN2 is too complex.
 
+## Performing tests
+Thank you in advance for testing our pre-release. Please, write a test log. Note 
+* date
+* devices (hardware / software (Android API Level)
+* some specifics if there are some (floating around in a low orbit, seriously: Very crowded (lot of BT phones around - something like that))
+
 ## Set up
 Install app on an phone. Start app.
 A screen must appear that forces to enter a user name and creates an RSA key pair.
