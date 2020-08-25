@@ -2,6 +2,6 @@ SN2 is going to be showcase. It is a proof of concept that a pure mobile decentr
 
 SN2 is a pure non-profit project. Most work is done at [HTW Berlin](https://www.htw-berlin.de/). Don't hesitate to contact [me](https://github.com/thsc42).
 
-While the technical basis became quite stable, we are still in pre-releases with SN2. The release and test plan is more or less for internal use - but feel free to have a look. Features and usage will be explained on this page as soon as release 1 ist out.
+While the technical basis became quite stable, we are still in pre-releases with SN2. The Release plan and Test plan is more or less for internal use - but feel free to have a look. Features and usage will be explained on this page as soon as release 1 ist out.
 
 
