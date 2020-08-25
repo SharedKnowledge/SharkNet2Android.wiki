@@ -1,4 +1,6 @@
 # Releases
+Those release will all be pre-releases for the next forseeable future. We call it release as soon as we have a GUI that's not as creepy as it is now. And a real release must be tested on more than our three phones in the lab from same manufacturer with the same API level :/
+
 ## Release 1
 Features:
 * Contact management
