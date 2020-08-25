@@ -1,4 +1,4 @@
-# Version 1
+# Pre-Release Version 1
 General remark: There are three java libs which perform most of the algorithms. All features below are tested with those libraries but no in combination with the [ASAPAndroid lib](https://github.com/SharedKnowledge/ASAPAndroid) and with this application. Potential errors will be originated (in most cases) in some bad use of API, wrong states, or similar stuff that comes from the combination of all those parts.
 
 Don't even think of writing test which check behaviour of ASAP (see [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki)), the chat implementation ([makan](https://github.com/SharedKnowledge/MakanJava)) or [certificate exchange](https://github.com/SharedKnowledge/ASAPCertificateExchange). Debugging and testing must be done in those libs. It is much easier. SN2 is too complex.
