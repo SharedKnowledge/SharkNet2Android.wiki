@@ -76,4 +76,7 @@ Now you have access to [components' methods](http://sharksystem.net/asap/javadoc
 # Dependent components
 ## Makan
 
-## Write you own component
+# Write you own component
+First: It is not that difficult. Promised! Maybe a bit strange.
+
+
