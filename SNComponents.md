@@ -19,6 +19,53 @@ Have a look at the [ASAP Certificate Component Wiki](https://github.com/SharedKn
 
 Contact and certificate management is implemented in package [net.sharksystem.persons](https://github.com/SharedKnowledge/SharkNet2Android/tree/master/app/src/main/java/net/sharksystem/persons). The [PersonsStorage](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/persons/PersonsStorage.html) facade gives access to all relevant methods in this component.
 
+### Initialization
+This component must be initialized as any other component in SN2. The following considerations can be read a blueprint for your own implementation if you plan to do some.
+
+SN2 is based on the [ASAPAndroid library](https://github.com/SharedKnowledge/ASAPAndroid/wiki). In SN2, [SharkNetApp](https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/main/java/net/sharksystem/sharknet/android/SharkNetApp.java) implements the [ASAPApplication](https://github.com/SharedKnowledge/ASAPAndroid/wiki/ASAPApplication). Each application has to be initialized and so are their components.
+
+Here is nearly the complete initialization process of [SharkNetApp](https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/main/java/net/sharksystem/sharknet/android/SharkNetApp.java):
+```java
+List<CharSequence> appFormats = new ArrayList<>();
+
+// add component persons
+for(CharSequence f : PersonsStorageAndroidComponent.geRequiredFormats()) {
+    appFormats.add(f);
+}
+...
+// now we can create the initialize / construct the SharkNetApp singleton.
+SharkNetApp.singleton = new SharkNetApp(appFormats, initActivity);
+
+// finally we can initialize sub components like person
+PersonsStorageAndroidComponent.initialize(
+    SharkNetApp.singleton, // ASAPApplication
+    SharkNetApp.singleton // OwnerFactory
+);
+...
+
+// launch the system
+SharkNetApp.singleton.startASAPApplication();
+}
+
+```
+Setting up an [ASAPApplication](https://github.com/SharedKnowledge/ASAPAndroid/wiki/ASAPApplication) os a two step process. An object with required format must be created and finally it can be started. An application with sub components must first get all required formats prior to its creation. Each sub component must provide a _static_ method. It is called _before_ the actual component is created.
+
+The application can be constructed with those information (```new SharkNetApp(appFormats, initActivity)```. Sub components can be initialized with this object: ```PersonsStorageAndroidComponent.initialize``` in this case. Finally, the app itself is started and so all required ASAPEngines, see [ASAPAndroid library for details](https://github.com/SharedKnowledge/ASAPAndroid/wiki).
+
+It is not a big deal, though. Here is the [implementation](https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/main/java/net/sharksystem/persons/android/PersonsStorageAndroidComponent.java).
+
+Here is the code that provides SharkNetApp with the format information. Not a big deal:
+```java
+public static Collection<CharSequence> geRequiredFormats() {
+    Collection<CharSequence> formats = new ArrayList<>();
+    formats.add(PersonsStorageAndroidComponent.CREDENTIAL_APP_NAME);
+    return formats;
+}
+```
+
+### Get access to the component
+
+
 
 # Dependent components
 ## Makan
