@@ -11,10 +11,13 @@ SN2 is a showcase, test platform and playground to implement new application com
 
 # Root components
 ## Certificates and contacts
-Contact and certificate management is implemented in package [net.sharksystem.persons](https://github.com/SharedKnowledge/SharkNet2Android/tree/master/app/src/main/java/net/sharksystem/persons).
+This components manages contacts, their names and certificates. It provides public keys and offers methods to manage the local private/public key pair. It includes an Android Key Storage. 
 
-The [PersonsStorage](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/persons/PersonsStorage.html) facade gives access to all relevant methods in this component. Have a look at the [ASAP Certificate Component Wiki](https://github.com/SharedKnowledge/ASAPCertificateExchange/wiki) for more details.
+It uses ASAP to spread certificates within a peer group. You do not have to deal with user management and anything about a public key infrastructure (PKI). This component does not offer methods for ASAP encryption and digital signing. It provides methods to get public keys and the local private key, though.
 
+Have a look at the [ASAP Certificate Component Wiki](https://github.com/SharedKnowledge/ASAPCertificateExchange/wiki) for concepts and some details. (The considerations about identity assurance are quite unique and special to this kind of decentralized networks.)
+
+Contact and certificate management is implemented in package [net.sharksystem.persons](https://github.com/SharedKnowledge/SharkNet2Android/tree/master/app/src/main/java/net/sharksystem/persons). The [PersonsStorage](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/persons/PersonsStorage.html) facade gives access to all relevant methods in this component.
 
 
 # Dependent components
