@@ -1,4 +1,4 @@
-[root](https://./#Root components)
+[root](https://./SNComponents#Root-components)
 
 SN2 is a showcase, test platform and playground to implement new application components. Here are some SN2 component rules:
 * No circular dependencies. Components can use others but vice-versa. There is a component hierarchy. Components with no further dependencies are called root compoments
