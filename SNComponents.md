@@ -1,6 +1,6 @@
 **Topics**
-* [Root components](./SNComponents#root-components)
-* [Dependent components](./SNComponents#dependent-components)
+* [Certificates and contacts](./SNComponents#certificates-and-contacts)
+* [Chat - Makan](./SNComponents#makan)
 * [Write you own component](./SNComponents#write-you-own-component)
 
 SN2 is a showcase, test platform and playground to implement new application components. Here are some SN2 component rules:
@@ -10,7 +10,7 @@ SN2 is a showcase, test platform and playground to implement new application com
 * Each Component uses its own ASAPEngine and can be distinguished from other by its format.
 
 # Root components
-## Secure Key and contact management
+## Certificates and contacts
 Contact and certificate management is implemented in package [net.sharksystem.persons](https://github.com/SharedKnowledge/SharkNet2Android/tree/master/app/src/main/java/net/sharksystem/persons).
 
 The [PersonsStorage](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/persons/PersonsStorage.html) facade gives access to all relevant methods in this component. Have a look at the [ASAP Certificate Component Wiki](https://github.com/SharedKnowledge/ASAPCertificateExchange/wiki) for more details.
