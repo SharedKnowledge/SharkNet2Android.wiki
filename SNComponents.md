@@ -20,6 +20,8 @@ Have a look at the [ASAP Certificate Component Wiki](https://github.com/SharedKn
 Contact and certificate management is implemented in package [net.sharksystem.persons](https://github.com/SharedKnowledge/SharkNet2Android/tree/master/app/src/main/java/net/sharksystem/persons). The [PersonsStorage](http://sharksystem.net/asap/javadocASAPCertificates/net/sharksystem/persons/PersonsStorage.html) facade gives access to all relevant methods in this component.
 
 ### Initialization
+_This section is no required reading if you only want to use this component. Read it if you plan to implement your own sub component or if you like to discuss software architectural issues. If not, go ahead with next sub section (get access)_
+
 This component must be initialized as any other component in SN2. The following considerations can be read a blueprint for your own implementation if you plan to do some.
 
 SN2 is based on the [ASAPAndroid library](https://github.com/SharedKnowledge/ASAPAndroid/wiki). In SN2, [SharkNetApp](https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/main/java/net/sharksystem/sharknet/android/SharkNetApp.java) implements the [ASAPApplication](https://github.com/SharedKnowledge/ASAPAndroid/wiki/ASAPApplication). Each application has to be initialized and so are their components.
@@ -64,8 +66,12 @@ public static Collection<CharSequence> geRequiredFormats() {
 ```
 
 ### Get access to the component
+```PersonsStorageAndroidComponent.initialize``` creates a singleton. After initialization, you get access to this singleton by calling somewhere in your code:
 
-
+```java
+PersonsStorageAndroidComponent.getPersonsStorage();
+```
+Now you have access to [components' methods](http://sharksystem.net/asap/javadocASAPCertificates/). See [ASAP Certificate Component Wiki](https://github.com/SharedKnowledge/ASAPCertificateExchange/wiki) for concepts and some details. 
 
 # Dependent components
 ## Makan
