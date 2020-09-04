@@ -81,7 +81,7 @@ First: It is not that difficult. Promised! Maybe a bit strange.
 
 * Read about other components before you design your own. It takes some time to implement one. It could speed up your work. Take your time.
 
-* You work with the [ASAPAndroid library]((https://github.com/SharedKnowledge/ASAPAndroid/wiki)). Get familiar with it. Read example code.
+* You work with the [ASAPAndroid library](https://github.com/SharedKnowledge/ASAPAndroid/wiki). Get familiar with it. Read example code.
 * Write you application according with Android library. Even create an [ASAPApplication](https://github.com/SharedKnowledge/ASAPAndroid/wiki/ASAPApplication). Have in mind that this class will no be used once your component is integrated in SN2. It helps to test your app, though.
 * Test your application
 * Implement a singleton that implements [ASAPApplicationComponent](http://sharksystem.net/asap/javadocASAPAndroid/net/sharksystem/asap/android/apps/ASAPApplicationComponent.html). Have look at examples, e.g. [PersonsStorageAndroidComponent](https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/main/java/net/sharksystem/persons/android/PersonsStorageAndroidComponent.java)
