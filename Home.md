@@ -1,4 +1,21 @@
-SN2 is going to be showcase. It is a proof of concept that a pure mobile decentralized system based on ASAP works in the real world on real hardware. ASAP is routing protocol optimized for ad-hoc networks. ASAP apps can work even without Internet access - because it is gone or shall be avoided, see [ASAP Wiki](https://github.com/SharedKnowledge/ASAPJava/wiki) for more details.
+SN2 will be a pure decentralized mobile app for small and medium groups. Its first version will provide a messenger, a public key infrastructure (certificate creation and exchange), point-to-point and end-to-end security (encryption and signing).  Version 1 will solely be based on Bluetooth communication. 
+
+We work on a currency system which is not even based on P2P networks but purely on Ad-hoc networks. (Cannot work? Of course it can. We do since Bronze Age.
+
+SN2 will be a proof of concept. It proofs that mobile apps can work even with total loss (or deliberate avoidance) of Internet access. We see three primary fields:
+* Localized games in short range networks
+* Apps for search and rescue scenarios in regions with loss of Internet access
+* Groups with highest security needs. SN2 gives full control over used networks. In its most paranoid version – SN2 will not use Internet and will not leave any trace.
+
+SN2 is (still) mostly used as test field for other related software components, which are
+* [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki) (Basis of the Ad-hoc communication features and cryptography)
+* [ASAPAndroid](https://github.com/SharedKnowledge/ASAPAndroid/wiki) (Layer 2 (point-to-point) connections for Java, e.g. Bluetooth)
+* [ASAPCertificateExchange](https://github.com/SharedKnowledge/ASAPCertificateExchange/wiki) (decentralized PKI based on ASAP)
+* [MakanJava](https://github.com/SharedKnowledge/MakanJava) (messenger application logic based on ASAP)
+* ASAP currency (comming soon - hopefully)
+
+This project glues all components together for testing and for demonstration purposes.
+Peer-to-peer (P2P) is not the last step of decentralization. SN2 / ASAP is.
 
 SN2 is a pure non-profit project. Most work is done at [HTW Berlin](https://www.htw-berlin.de/). Don't hesitate to contact [me](https://github.com/thsc42).
 
