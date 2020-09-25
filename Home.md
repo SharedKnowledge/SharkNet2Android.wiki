@@ -1,4 +1,4 @@
-# Ad-hoc, decentralized, mobile and even without Internet
+# Ad-hoc applications - another step towards decentralization
 SN2 will be a pure decentralized mobile app for small and medium groups. Its first version will provide a messenger, a public key infrastructure (certificate creation and exchange), point-to-point and end-to-end security (encryption and signing).  Version 1 will solely be based on Bluetooth communication. 
 
 We work on a currency system which is not even based on P2P networks but purely on Ad-hoc networks. (Cannot work? Of course it can. We do it since Bronze Age and a bit more sophisticated since the Renaissance (15th century))
