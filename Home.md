@@ -8,7 +8,9 @@ We also work on support of more network support: Wifi direct, LoRa and of course
 SN2 will be a proof of concept. It proofs that mobile apps can work even with total loss (or deliberate avoidance) of Internet access. We see three primary fields:
 * Localized games in short range networks
 * Apps for search and rescue scenarios in regions with loss of Internet access
-* Groups with highest security needs. SN2 gives full control over used networks and remaining traces. Lack of any server makes profiling extremely difficult and close to impossible by avoiding Internet.
+* Groups with highest security needs. SN2 gives full control over used networks and remaining traces. Lack of any server makes profiling and disrupting of your communication extremely difficult and close to impossible by avoiding Internet.
+
+A decentralized application can barely by interrupted or watched if it constantly changes it physical basis. That’s Ad-hoc networking. ASAP brings this concept from communication network to your application.
 
 SN2 is (still) mostly used as test field for other related software components, which are
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki) (Basis of the Ad-hoc communication features and cryptography)
