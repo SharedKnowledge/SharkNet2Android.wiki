@@ -10,7 +10,9 @@ SN2 will be a proof of concept. It proofs that mobile apps can work even with to
 * Apps for search and rescue scenarios in regions with loss of Internet access
 * Groups with highest security needs. SN2 gives full control over used networks and remaining traces. Lack of any server makes profiling and disrupting of your communication extremely difficult and close to impossible by avoiding Internet.
 
-A decentralized application can barely by interrupted or watched if it constantly changes it physical basis. That’s Ad-hoc networking. ASAP brings this concept from communication network to your application.
+A decentralized application can barely by interrupted or watched if it constantly changes it physical basis. That’s _Ad-hoc networking_. ASAP allows implementing _Ad-hoc applications_.
+
+Peer-to-peer (P2P) is not the last step of decentralization. They need stable Internet access. ASAP apps do not.
 
 SN2 is (still) mostly used as test field for other related software components, which are
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki) (Basis of the Ad-hoc communication features and cryptography)
@@ -20,7 +22,7 @@ SN2 is (still) mostly used as test field for other related software components, 
 * ASAP currency (comming soon - hopefully)
 
 This project glues all components together for testing and for demonstration purposes.
-Peer-to-peer (P2P) is not the last step of decentralization. SN2 / ASAP is even more decentralized ;).
+
 
 While the technical basis became quite stable, we are still in pre-releases with SN2. The [release](https://github.com/SharedKnowledge/SharkNet2Android/wiki/Release-plan) and [test plan](https://github.com/SharedKnowledge/SharkNet2Android/wiki/Test-plan) is more or less for internal use - but feel free to have a look. Features and usage will be explained on this page as soon as release 1 ist out.
 
