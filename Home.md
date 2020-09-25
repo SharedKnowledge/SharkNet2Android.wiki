@@ -19,10 +19,12 @@ SN2 is (still) mostly used as test field for other related software components, 
 This project glues all components together for testing and for demonstration purposes.
 Peer-to-peer (P2P) is not the last step of decentralization. SN2 / ASAP is even more decentralized ;).
 
-SN2 is a pure non-profit project. Most work is done at [HTW Berlin](https://www.htw-berlin.de/). Don't hesitate to contact [me](https://github.com/thsc42).
-
 While the technical basis became quite stable, we are still in pre-releases with SN2. The [release](https://github.com/SharedKnowledge/SharkNet2Android/wiki/Release-plan) and [test plan](https://github.com/SharedKnowledge/SharkNet2Android/wiki/Test-plan) is more or less for internal use - but feel free to have a look. Features and usage will be explained on this page as soon as release 1 ist out.
 
-You are welcome to join. Contact [me](https://github.com/thsc42). There is also a short summary of steps how to [add a new component](./Implement-a-new-component) to SN2.
+There is also a short summary of steps how to [add a new component](./Implement-a-new-component) to SN2.
+
+SN2 is a pure non-profit project. Most work is done at [HTW Berlin](https://www.htw-berlin.de/).
+
+Contact [me](https://github.com/thsc42) for questions, suggestions or - even better -  if you want to join us. 
 
 
