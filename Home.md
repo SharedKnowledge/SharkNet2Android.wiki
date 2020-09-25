@@ -2,6 +2,8 @@ SN2 will be a pure decentralized mobile app for small and medium groups. Its fir
 
 We work on a currency system which is not even based on P2P networks but purely on Ad-hoc networks. (Cannot work? Of course it can. We do since Bronze Age.
 
+We also work on support of more network support: Wifi direct, LoRa and of course secure Internet connection, e.g. with TOR.
+
 SN2 will be a proof of concept. It proofs that mobile apps can work even with total loss (or deliberate avoidance) of Internet access. We see three primary fields:
 * Localized games in short range networks
 * Apps for search and rescue scenarios in regions with loss of Internet access
