@@ -10,7 +10,7 @@ SN2 will be a proof of concept. It proofs that mobile apps can work even with to
 * Apps for search and rescue scenarios in regions with loss of Internet access
 * Groups with highest security needs. SN2 gives full control over used networks and remaining traces. Lack of any server makes profiling and disrupting of your communication extremely difficult and close to impossible by avoiding Internet.
 
-A decentralized application can barely by interrupted (e.g. by a natural disaster) or watched if it can constantly change its physical basis. That’s _Ad-hoc networking_. ASAP allows implementing _Ad-hoc applications_.
+A decentralized application can barely by interrupted (e.g. by a natural disaster) or watched if it can constantly change its physical basis. That’s _Ad-hoc networking_. ASAP allows implementing **Ad-hoc applications**.
 
 Peer-to-peer (P2P) is not the last step of decentralization. They need stable Internet access. ASAP apps do not.
 
