@@ -12,7 +12,7 @@ SN2 will be a proof of concept. It proofs that mobile apps can work even with to
 
 A decentralized application can barely by interrupted (e.g. by a natural disaster) or watched if it can constantly change its physical basis. That’s _Ad-hoc networking_. ASAP allows implementing **Ad-hoc applications**.
 
-Peer-to-peer (P2P) is not the last step of decentralization. They need stable Internet access. ASAP apps do not.
+Peer-to-peer (P2P) is not the last step of decentralization. Nearly any P2P system requires stable Internet access. ASAP apps do not.
 
 SN2 is (still) mostly used as test field for other related software components, which are
 * [ASAPJava](https://github.com/SharedKnowledge/ASAPJava/wiki) (Basis of the Ad-hoc communication features and cryptography)
