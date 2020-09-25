@@ -15,7 +15,7 @@ SN2 is (still) mostly used as test field for other related software components, 
 * ASAP currency (comming soon - hopefully)
 
 This project glues all components together for testing and for demonstration purposes.
-Peer-to-peer (P2P) is not the last step of decentralization. SN2 / ASAP is.
+Peer-to-peer (P2P) is not the last step of decentralization. SN2 / ASAP is even more decentralized ;).
 
 SN2 is a pure non-profit project. Most work is done at [HTW Berlin](https://www.htw-berlin.de/). Don't hesitate to contact [me](https://github.com/thsc42).
 
