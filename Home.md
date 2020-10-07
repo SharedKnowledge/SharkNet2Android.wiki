@@ -32,4 +32,6 @@ SN2 is a pure non-profit project. Most work is done at [HTW Berlin](https://www.
 
 Contact [me](https://github.com/thsc42) for questions, suggestions or - even better -  if you want to join us. 
 
+You want to compile SN2 yourself: Follow the sn2 ide setup instructions.
+
 
