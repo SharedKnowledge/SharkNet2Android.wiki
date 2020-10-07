@@ -1,5 +1,5 @@
 # Clone and run
-SN2 uses some libraries from parallel repositories. They are part of this repository. Clone this project. It compiles and runs with Android. If not, please contact me. We will fix it quickly.
+SN2 uses some libraries from parallel repositories. They are part of this repository. Clone this project. It compiles and runs with Android. If not, please contact [me](https://github.com/thsc42). We will fix it quickly.
 
 # Details
 If your are interested: SN2 used several libraries from parallel projects. See also build.gradle (Module: app) under your Gradle Scripts.
