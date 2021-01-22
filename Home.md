@@ -19,7 +19,7 @@ SN2 is (still) mostly used as test field for other related software components, 
 * [ASAPAndroid](https://github.com/SharedKnowledge/ASAPAndroid/wiki) (Layer 2 (point-to-point) connections for Java, e.g. Bluetooth)
 * [ASAPCertificateExchange](https://github.com/SharedKnowledge/ASAPCertificateExchange/wiki) (decentralized PKI based on ASAP)
 * [MakanJava](https://github.com/SharedKnowledge/MakanJava) (messenger application logic based on ASAP)
-* ASAP currency (comming soon - hopefully)
+* [ASAP currency](https://github.com/SharedKnowledge/ASAPFinancialDraft) (in its beginnings. Concept is clear, though. No blockchain.)
 
 This project glues all components together for testing and for demonstration purposes.
 
