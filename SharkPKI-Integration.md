@@ -7,4 +7,5 @@ We know people only when we met them in person or received a certificate. Welcom
 
 ## List of persons
 
-Edit: PersonEditActivity
+PersonEditActivity - view and allows setting signing failure estimation
+
