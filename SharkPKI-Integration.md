@@ -11,5 +11,6 @@ PersonEditActivity - view and allows setting signing failure estimation
 # Certificates
 
 ## Creation
+A certificate is created once a peer receives a public key and a user (a human being) _certifies_ its (if it is a machine) or her/his_ identity.
 
 ## Exchange
