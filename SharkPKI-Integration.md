@@ -2,3 +2,9 @@
 
 [SharkPKI](https://github.com/SharedKnowledge/SharkPKI/wiki) is a component. It is used as contact management in SN2 - implies: We have got a public key for any contact.
 We know people only when we met them in person or received a certificate. Welcome to our small world.
+
+[package net.sharksytem.pki.android](https://github.com/SharedKnowledge/SharkNet2Android/tree/master/app/src/main/java/net/sharksystem/pki/android)
+
+## List of persons
+
+Edit: PersonEditActivity
