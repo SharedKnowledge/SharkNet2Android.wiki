@@ -11,11 +11,19 @@ We know people only when we met them in person or received a certificate. Welcom
 
 ## Owner / User
 * OwnerActivity - shows user information. Allows creating new certificates. Send credentials..
-* OwnerCredentialSendActivity - dialog that allows users to send 
+* OwnerCredentialSendActivity - dialog that allows users to send - leads to sendOnlineCredentialMessage().
 
 # Certificates
 
 ## Creation
 A certificate is created once a peer receives a public key and a user (a human being) _certifies_ its (if it is a machine) or her/his _identity_.
+
+### send credential
+* OwnerCredentialSendActivity - is created as a result of user interaction by OwnerActivity. 
+Provides dialog that finally leads to a call to sendOnlineCredentialMessage()
+
+### receive credential
+
+* PersonAddReceivedCredentialsActivity - called with a received credential. Starts dialog, asks user whether to accept this credential and issue a certificate or not.
 
 ## Exchange
