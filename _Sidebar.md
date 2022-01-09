@@ -16,4 +16,6 @@
 * [SharkPKI](https://github.com/SharedKnowledge/ASAPCertificateExchange/wiki)
 
 # Insides
+* [SharkMessenger Integration](./SharkMessenger-Integration)
 * [SharkPKI Integration](./SharkPKI-Integration)
+* [ASAPHub Integration](./ASAPHub-Integration)
