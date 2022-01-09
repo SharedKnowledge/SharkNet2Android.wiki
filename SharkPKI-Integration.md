@@ -1,0 +1,4 @@
+[Working on it. Just a sketch, a collection of links and class names. We bring order in this mess asap.]
+
+[SharkPKI](https://github.com/SharedKnowledge/SharkPKI/wiki) is a component. It is used as contact management in SN2 - implies: We have got a public key for any contact.
+We know people only when we met them in person or received a certificate. Welcome to our small world.
