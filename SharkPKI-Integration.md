@@ -15,8 +15,10 @@ We know people only when we met them in person or received a certificate. Welcom
 
 # Certificates
 
-## Creation
+## Credential exchange
 A certificate is created once a peer receives a public key and a user (a human being) _certifies_ its (if it is a machine) or her/his _identity_.
+
+* CredentialExchangeActivity presents a description and give choice to receive or send credentials
 
 ### send credential
 * OwnerCredentialSendActivity - is created as a result of user interaction by OwnerActivity. 
