@@ -5,7 +5,11 @@ We know people only when we met them in person or received a certificate. Welcom
 
 [package net.sharksytem.pki.android](https://github.com/SharedKnowledge/SharkNet2Android/tree/master/app/src/main/java/net/sharksystem/pki/android)
 
-## List of persons
-
+# Persons management
 PersonEditActivity - view and allows setting signing failure estimation
 
+# Certificates
+
+## Creation
+
+## Exchange
