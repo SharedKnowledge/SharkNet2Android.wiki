@@ -7,10 +7,11 @@ We know people only when we met them in person or received a certificate. Welcom
 
 # Persons management
 ## Contacts
-PersonEditActivity - view and allows setting signing failure estimation
+* PersonEditActivity - view and allows setting signing failure estimation
 
 ## Owner / User
-OwnerActivity - shows user information. Allows creating new certificates.
+* OwnerActivity - shows user information. Allows creating new certificates. Send credentials..
+* OwnerCredentialSendActivity - dialog that allows users to send 
 
 # Certificates
 
