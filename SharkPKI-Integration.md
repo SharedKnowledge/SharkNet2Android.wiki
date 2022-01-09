@@ -6,11 +6,15 @@ We know people only when we met them in person or received a certificate. Welcom
 [package net.sharksytem.pki.android](https://github.com/SharedKnowledge/SharkNet2Android/tree/master/app/src/main/java/net/sharksystem/pki/android)
 
 # Persons management
+## Contacts
 PersonEditActivity - view and allows setting signing failure estimation
+
+## Owner / User
+OwnerActivity - shows user information. Allows creating new certificates.
 
 # Certificates
 
 ## Creation
-A certificate is created once a peer receives a public key and a user (a human being) _certifies_ its (if it is a machine) or her/his_ identity.
+A certificate is created once a peer receives a public key and a user (a human being) _certifies_ its (if it is a machine) or her/his _identity_.
 
 ## Exchange
