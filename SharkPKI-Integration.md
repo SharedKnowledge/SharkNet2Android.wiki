@@ -21,11 +21,14 @@ A certificate is created once a peer receives a public key and a user (a human b
 * CredentialExchangeActivity presents a description and give choice to receive or send credentials
 
 ### send credential
-* OwnerCredentialSendActivity - is created as a result of user interaction by OwnerActivity. 
-Provides dialog that finally leads to a call to sendOnlineCredentialMessage()
+* CredentialSendActivity - is created as a result of user interaction by OwnerActivity. 
+Provides dialog that finally leads to a call to sendOnlineCredentialMessage() - start 
+* CredentialViewActivity - presents received credential and asks for patience
 
 ### receive credential
+* CredentialWaitToReceiveActivity simply asks user to wait - once received.
+* CredentialViewActivity - presents received credential and asks for confirmation (or not)
+* PersonAddReceivedCredentialsActivity - called with a received credential. Starts dialog, asks user whether to accept this credential and issue a certificate or not. Returns certificate -- maybe user can give that person another name.
 
-* PersonAddReceivedCredentialsActivity - called with a received credential. Starts dialog, asks user whether to accept this credential and issue a certificate or not.
 
 ## Exchange
