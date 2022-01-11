@@ -27,8 +27,7 @@ Provides dialog that finally leads to a call to sendOnlineCredentialMessage() - 
 
 ### receive credential
 * CredentialWaitToReceiveActivity simply asks user to wait - once received.
-* CredentialViewActivity - presents received credential and asks for confirmation (or not)
-* PersonAddReceivedCredentialsActivity - called with a received credential. Starts dialog, asks user whether to accept this credential and issue a certificate or not. Returns certificate -- maybe user can give that person another name.
+* CredentialViewActivity - presents received credential and asks for confirmation (or not) creates a certificate that is automatically sent and herewith stored with peer's ASAPStorage.
 
 
 ## Exchange
