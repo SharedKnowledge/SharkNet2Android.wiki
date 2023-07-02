@@ -21,4 +21,4 @@
 * [ASAPHub Integration](./ASAPHub-Integration)
 
 # Test Guide
-* [Scenarios: Adding Messages](./TestScenario1)
+* [Scenarios: Adding Messages](./ScenarioAddingMessages)
