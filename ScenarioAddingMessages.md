@@ -23,7 +23,7 @@ Before adding messages some things need to be set up. In the case of adding mess
 
 Inside the channel view all added messages are displayed and additional ones can be created.
 
-## Scenario 1: Sending a message to anybody
+## Scenario 1: Send a message to anybody
 
 1. Click "Add Message" in the channel view
 2. Inside the EditText type the message
@@ -45,7 +45,7 @@ Inside the channel view all added messages are displayed and additional ones can
   <img src="/img1.png" width="200" />
 </p>
 
-## Scenario 2: Sending a signed message to anybody
+## Scenario 2: Send a signed message to anybody
 
 1. Click "Add Message" in the channel view
 2. Inside the EditText type the message
@@ -96,3 +96,131 @@ Inside the channel view all added messages are displayed and additional ones can
   <img src="/img1.png" width="100" />
   <img src="/img1.png" width="200" />
 </p>
+
+## Scenario 4: Send a message to a contact
+
+1. Click "Add Message" in the channel view
+2. Inside the EditText type the message
+3. Click "Select" to select a contact
+4. Inside the contacts list, select a contact by clicking it
+5. Press "Done Selection" to select the contact and return to adding the message
+6. The recipient should be the contacts name
+7. Click "Send" to add the message
+8. The message should now be displayed in the channel view
+
+<p float="left">
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" /> 
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+<p float="left">
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+
+## Scenario 5: Send an encrypted message to a contact
+
+1. Click "Add Message" in the channel view
+2. Inside the EditText type the message
+3. Click "Select" to select a contact
+4. Inside the contacts list, select a contact by clicking it
+5. Press "Done Selection" to select the contact and return to adding the message
+6. The recipient should be the contacts name
+7. Click the checkbox "encrypt" to encrypt the message. The box should now be checked
+8. Click "Send" to add the message
+9. The message should now be displayed in the channel view
+
+<p float="left">
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" /> 
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+<p float="left">
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+
+## Scenario 6: Send a signed message to a contact
+
+1. Click "Add Message" in the channel view
+2. Inside the EditText type the message
+3. Click "Select" to select a contact
+4. Inside the contacts list, select a contact by clicking it
+5. Press "Done Selection" to select the contact and return to adding the message
+6. The recipient should be the contacts name
+7. Click the checkbox "sign" to sign the message. The box should now be checked
+8. Click "Send" to add the message
+9. The message should now be displayed in the channel view
+
+<p float="left">
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" /> 
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+<p float="left">
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+
+## Scenario 7: Send an encrypted and signed message to a contact
+
+1. Click "Add Message" in the channel view
+2. Inside the EditText type the message
+3. Click "Select" to select a contact
+4. Inside the contacts list, select a contact by clicking it
+5. Press "Done Selection" to select the contact and return to adding the message
+6. The recipient should be the contacts name
+7. Click the checkbox "encrypt" to encrypt the message. The box should now be checked
+8. Click the checkbox "sign" to sign the message. The box should now be checked
+9. Click "Send" to add the message
+10. The message should now be displayed in the channel view
+
+<p float="left">
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" /> 
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+<p float="left">
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+
+Scenario 8: Abort sending a message
+
+1. Click "Add Message" in the channel view
+2. Inside the EditText type the message
+3. Click "Abort" to abort adding the message
+4. Back in the channel view, the message should not appear
+
+<p float="left">
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" /> 
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
+
