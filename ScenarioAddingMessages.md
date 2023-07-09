@@ -224,3 +224,29 @@ Scenario 8: Abort sending a message
   <img src="/img1.png" width="200" />
 </p>
 
+## Scenario 9: Sending an empty message is prohibited
+
+1. Click "Add Message" in the channel view
+2. The Button "Send" should be disabled so that an empty message can not be send
+
+<p float="left">
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" /> 
+  <img src="/img1.png" width="200" />
+</p>
+
+## Scenario 10: Send multiple messages
+
+1. Click "Add Message" in the channel view
+2. Inside the EditText type the message
+3. Click "Send" to add the message
+4. Repeat steps 1 to 3 two more times
+5. Three messages should now be displayed in the channel view
+
+<p float="left">
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" /> 
+  <img src="/img1.png" width="200" />
+  <img src="/img1.png" width="100" />
+  <img src="/img1.png" width="200" />
+</p>
