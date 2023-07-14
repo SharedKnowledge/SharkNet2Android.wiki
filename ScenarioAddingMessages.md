@@ -10,15 +10,11 @@ Before adding messages some things need to be set up. In the case of adding mess
 4. Click on the channel to enter the channel view
 
 <p float="left">
-  <img src="/img1.png" width="200" />
-  <img src="/img1.png" width="100" /> 
-  <img src="/img1.png" width="200" />
-  <img src="/img1.png" width="100" />
-  <img src="/img1.png" width="200" />
-</p>
-<p float="left">
-  <img src="/img1.png" width="100" />
-  <img src="/img1.png" width="200" />
+  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/SetUp/SetUp1.png" width="200" />
+  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/Shared/Arrow.png" width="100" hspace="20" /> 
+  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/SetUp/SetUp2.png" width="200" />
+  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/Shared/Arrow.png" width="100" hspace="20" /> 
+  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/SetUp/SetUp3.png" width="200" />
 </p>
 
 Inside the channel view all added messages are displayed and additional ones can be created.
