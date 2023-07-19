@@ -11,9 +11,9 @@ Before adding messages some things need to be set up. In the case of adding mess
 
 <p float="left">
   <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/SetUp/SetUp1.png" width="200" />
-  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/Shared/Arrow.png" width="100" hspace="20" /> 
+  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/Shared/Arrow.png" width="80" hspace="20" /> 
   <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/SetUp/SetUp2.png" width="200" />
-  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/Shared/Arrow.png" width="100" hspace="20" /> 
+  <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/Shared/Arrow.png" width="80" hspace="20" /> 
   <img src="https://github.com/SharedKnowledge/SharkNet2Android/blob/master/app/src/javadoc/net/sharksystem/addMessageScenarios/SetUp/SetUp3.png" width="200" />
 </p>
 
